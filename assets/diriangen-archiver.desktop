@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Diriangen Archiver
+Comment=OpenSource archive manager written in pure Rust
+Exec=diriangen-gui %F
+Icon=diriangen-archiver
+Terminal=false
+Categories=Utility;Archiving;Compression;
+StartupWMClass=diriangen-archiver
+StartupNotify=true
+MimeType=application/zip;application/x-tar;application/gzip;application/x-xz;application/x-compressed-tar;application/x-xz-compressed-tar;application/x-bzip2;application/zstd;
+

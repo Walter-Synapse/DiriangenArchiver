@@ -1,0 +1,12 @@
+/target
+/releases/
+/tmp/
+Cargo.lock
+**/*.rs.bk
+*.swp
+.DS_Store
+.fuse_hidden*
+*.diriangen.*.part
+
+GEMINI.md
+ROADMAP.md

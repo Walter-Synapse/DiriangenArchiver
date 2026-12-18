@@ -1,0 +1,51 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/diriangen-core",
+    "crates/diriangen-cli",
+    "crates/diriangen-gui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+authors = ["Walter"]
+
+[workspace.dependencies]
+thiserror = "2"
+clap = { version = "4", features = ["derive"] }
+clap_complete = "4"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+iced = { version = "0.13", features = ["svg", "image", "advanced"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+flate2 = { version = "1.0", default-features = false, features = ["rust_backend"] }
+zip = { version = "9.10", default-features = false, features = ["deflate-flate2", "aes-crypto"] }
+tar = "0.4"
+lzma-rs = "0.3"
+ruzstd = "0.9"
+bzip2-rs = "0.1"
+walkdir = "2.5"
+regex = "1"
+tempfile = "3.10"
+crc32fast = "1.4"
+sha2 = { version = "0.10", default-features = false, features = ["std"] }
+blake2 = { version = "0.10", default-features = false, features = ["std"] }
+sevenz-rust2 = { version = "0.28", default-features = false, features = ["aes256", "compress", "util", "deflate"] }
+aes-gcm = { version = "0.10", default-features = false, features = ["aes", "alloc"] }
+aes = "0.8"
+cbc = { version = "0.1", features = ["block-padding", "alloc"] }
+hmac = "0.12"
+pbkdf2 = { version = "0.12", default-features = false, features = ["hmac"] }
+argon2 = { version = "0.5", default-features = false, features = ["alloc", "zeroize"] }
+zeroize = { version = "1.8", features = ["derive"] }
+reed-solomon-erasure = "6.0"
+getrandom = "0.2"
+ppmd-rust = "1.6"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+opt-level = 3
+

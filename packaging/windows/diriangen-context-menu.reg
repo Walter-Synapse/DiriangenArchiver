@@ -1,0 +1,25 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\DiriangenArchiver]
+"MUIVerb"="Diriangen Archiver"
+"SubCommands"=""
+"Icon"="diriangen-gui.exe,0"
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\DiriangenArchiver\shell\01_Add]
+"MUIVerb"="Add to archive..."
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\DiriangenArchiver\shell\01_Add\command]
+@="\"diriangen-gui.exe\" --add \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\DiriangenArchiver\shell\02_ExtractHere]
+"MUIVerb"="Extract here"
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\DiriangenArchiver\shell\02_ExtractHere\command]
+@="\"diriangen-cli.exe\" extract --here \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\DiriangenArchiver\shell\03_ExtractSubdir]
+"MUIVerb"="Extract to subfolder"
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\DiriangenArchiver\shell\03_ExtractSubdir\command]
+@="\"diriangen-cli.exe\" extract --to-subdir \"%1\""
+

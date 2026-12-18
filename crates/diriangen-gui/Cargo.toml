@@ -1,0 +1,16 @@
+[package]
+name = "diriangen-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+diriangen-core = { version = "0.1.0", path = "../diriangen-core" }
+chrono.workspace = true
+iced.workspace = true
+image.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+

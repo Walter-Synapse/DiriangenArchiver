@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Diriangen Archiver
+Name[es]=Diriangen Archiver
+GenericName=Archive Manager
+GenericName[es]=Gestor de archivos comprimidos
+Comment=100% Pure-Rust OpenSource archive manager inspired by WinRAR
+Comment[es]=Archivador OpenSource 100% Rust puro inspirado en WinRAR
+Exec=diriangen-gui %F
+Icon=diriangen-archiver
+Terminal=false
+Categories=Utility;Archiving;Compression;
+MimeType=application/zip;application/x-rar;application/vnd.rar;application/x-7z-compressed;application/x-tar;application/gzip;application/x-compressed-tar;application/x-xz;application/x-xz-compressed-tar;application/zstd;application/x-zstd-compressed-tar;application/x-bzip2;application/x-bzip2-compressed-tar;
+StartupNotify=true
+

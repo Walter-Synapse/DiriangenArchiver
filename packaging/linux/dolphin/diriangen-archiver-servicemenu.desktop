@@ -1,0 +1,39 @@
+[Desktop Entry]
+Type=Service
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+MimeType=all/all;
+Actions=AddToArchive;AddQuickZip;ExtractFiles;ExtractHere;ExtractToSubdir;
+X-KDE-Submenu=Diriangen Archiver
+X-KDE-Submenu[es]=Diriangen Archiver
+Icon=diriangen-archiver
+
+[Desktop Action AddToArchive]
+Name=Add to archive...
+Name[es]=Añadir al archivo...
+Icon=archive-insert
+Exec=diriangen-gui --add %F
+
+[Desktop Action AddQuickZip]
+Name=Add to archive (.zip)
+Name[es]=Añadir al archivo (.zip)
+Icon=archive-insert
+Exec=diriangen-cli add "%f.zip" %F
+
+[Desktop Action ExtractFiles]
+Name=Extract files...
+Name[es]=Extraer ficheros...
+Icon=archive-extract
+Exec=diriangen-gui --extract %f
+
+[Desktop Action ExtractHere]
+Name=Extract here
+Name[es]=Extraer aquí
+Icon=archive-extract
+Exec=diriangen-cli extract --here %f
+
+[Desktop Action ExtractToSubdir]
+Name=Extract to subfolder
+Name[es]=Extraer en subcarpeta
+Icon=archive-extract
+Exec=diriangen-cli extract --to-subdir %f
+

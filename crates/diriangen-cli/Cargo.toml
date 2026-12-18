@@ -1,0 +1,12 @@
+[package]
+name = "diriangen-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+clap.workspace = true
+clap_complete.workspace = true
+diriangen-core = { version = "0.1.0", path = "../diriangen-core" }
+
